@@ -1,0 +1,24 @@
+{
+  "name": "js_html-parser",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/YMatDevs/js_html-parser#readme",
+  "bugs": {
+    "url": "https://github.com/YMatDevs/js_html-parser/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YMatDevs/js_html-parser.git"
+  },
+  "author": "Yash Mathur",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsup": "^8.5.1",
+    "typescript": "^7.0.2"
+  }
+}
